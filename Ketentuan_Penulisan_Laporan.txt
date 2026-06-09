@@ -1,0 +1,147 @@
+Project Akhir
+Mata Kuliah Metode Kuantitatif
+29 Mei 2026
+A. Pendahuluan
+Tugas akhir Mata Kuliah Metode Kuantitatif dikerjakan secara individu atau berkelompok
+(maksimal 2 per kelompok) dengan waktu pengerjaan selama 2 minggu. Setiap mahasiswa
+wajib memilih minimal satu topik atau metode yang telah dipelajari selama perkuliahan,
+kemudian menerapkannya pada dataset sekunder yang diperoleh dari sumber publik yang
+relevan.
+Mahasiswa diperbolehkan menggunakan lebih dari satu metode kuantitatif apabila
+penggabungan metode tersebut sesuai dengan karakteristik data dan tujuan penelitian.
+Misalnya, mahasiswa dapat menggabungkan PCA + Regresi Linear, PCA + Clustering,
+ANOVA + Uji Lanjut, K-Means + Analisis Biplot, atau kombinasi metode lain yang relevan.
+Penggabungan metode tidak bersifat wajib, tetapi sangat disarankan bagi mahasiswa yang ingin
+menghasilkan analisis yang lebih mendalam.
+B. Struktur dan Ketentuan Makalah
+Laporan project akhir ditulis dalam bentuk makalah ilmiah dengan struktur sebagai berikut:
+1. Judul
+Judul harus mencerminkan topik, dataset, dan metode yang digunakan.
+2. Nama dan Identitas Mahasiswa
+Memuat nama lengkap, NIM, kelas, dan program studi.
+3. Pendahuluan
+Pendahuluan minimal 500 kata. Bagian ini memuat:
+ latar belakang masalah,
+ urgensi atau alasan pentingnya topik,
+ rumusan masalah atau pertanyaan penelitian,
+ tujuan penelitian,
+ manfaat penelitian,
+ ruang lingkup penelitian.
+4. Data
+Bagian data memuat:
+ nama dataset,
+ sumber dataset,
+ tautan atau referensi dataset,
+ jumlah observasi,
+ jumlah variabel,
+ deskripsi variabel,
+ tipe data,
+ proses pembersihan data apabila dilakukan,
+ alasan dataset tersebut sesuai dengan pertanyaan penelitian.
+5. Metode
+Bagian metode minimal 700 kata. Bagian ini memuat:
+ metode yang digunakan,
+ alasan pemilihan metode,
+ kesesuaian metode dengan jenis data,
+ tahapan analisis,
+ prapemrosesan data,
+ pembagian data apabila diperlukan,
+ validasi atau evaluasi metode,
+ rumus atau konsep utama yang digunakan,
+ alur analisis dari awal hingga akhir.
+Apabila mahasiswa menggunakan kombinasi metode, maka bagian ini wajib menjelaskan
+hubungan antar metode tersebut. Misalnya, jika menggunakan PCA + Regresi, mahasiswa
+harus menjelaskan mengapa PCA dilakukan terlebih dahulu, bagaimana komponen utama
+dipilih, dan bagaimana komponen tersebut digunakan dalam model regresi.
+6. Hasil dan Pembahasan
+Bagian hasil dan pembahasan minimal 700 kata. Bagian ini memuat:
+ hasil eksplorasi data,
+ hasil penerapan metode,
+ tabel atau grafik yang relevan,
+ interpretasi hasil,
+ pembahasan berdasarkan pertanyaan penelitian,
+ evaluasi kelebihan dan keterbatasan metode,
+ keterkaitan hasil dengan teori atau penelitian sebelumnya.
+Mahasiswa tidak hanya menampilkan output dari perangkat lunak, tetapi harus menjelaskan
+makna dari output tersebut. Setiap tabel, grafik, atau visualisasi harus diberi judul dan
+penjelasan.
+7. Kesimpulan dan Saran
+Bagian kesimpulan dan saran minimal 70 kata. Bagian ini memuat:
+ jawaban terhadap pertanyaan penelitian,
+ ringkasan hasil utama,
+ keterbatasan penelitian,
+ saran untuk penelitian atau analisis lanjutan.
+8. Daftar Pustaka
+Daftar pustaka minimal memuat 7 sumber dengan tahun terbit maksimal 5 tahun terakhir.
+Artinya, sumber yang digunakan harus terbit dalam rentang waktu 5 tahun terakhir dari tahun
+pelaksanaan tugas.
+Daftar pustaka ditulis menggunakan format sitasi yang konsisten, IEEE.
+C. Ketentuan Penggunaan AI
+Untuk menjaga keaslian karya ilmiah, penggunaan AI seperti ChatGPT, Copilot, Gemini,
+Claude, dan alat sejenisnya diizinkan dengan syarat tertentu. AI hanya boleh digunakan sebagai
+alat bantu belajar dan pendukung proses berpikir, bukan sebagai pengganti pemahaman
+mahasiswa.
+Mahasiswa tidak boleh:
+1. Menyalin langsung output AI tanpa memahami isinya.
+2. Menyalin teks AI lalu hanya melakukan parafrase minimal agar terlihat berbeda.
+3. Menghasilkan diagram, grafik, model, atau visualisasi melalui AI lalu memasukkannya
+ke laporan tanpa modifikasi dan tanpa penjelasan sendiri.
+4. Menggunakan AI untuk menulis seluruh bab secara otomatis.
+5. Menggunakan AI untuk membuat referensi palsu.
+6. Menggunakan AI untuk menghasilkan hasil analisis yang tidak dapat diverifikasi
+melalui kode, data, atau proses analisis yang jelas.
+Jika ditemukan bagian laporan yang identik atau sangat mirip dengan output AI tanpa proses
+penjelasan sendiri, maka nilai bagian tersebut adalah 0.
+D. Pernyataan Penggunaan AI
+Bagian ini wajib ada di akhir laporan, sebelum daftar pustaka. Apabila mahasiswa
+menggunakan AI, tuliskan pernyataan berikut:
+Pernyataan Penggunaan AI:
+Kelompok kami menggunakan alat AI, yaitu [sebutkan nama:
+ChatGPT/Gemini/Copilot/Claude/dll.], sebagai alat bantu untuk memahami materi dan
+mendapatkan contoh masalah. Seluruh isi laporan, perhitungan, pemodelan, dan penjelasan
+ditulis berdasarkan pemahaman kelompok sendiri. Tidak ada teks, diagram, grafik, atau hasil
+analisis yang disalin langsung dari output AI.
+Apabila mahasiswa tidak menggunakan AI sama sekali, tuliskan pernyataan berikut:
+Pernyataan Penggunaan AI:
+Kelompok kami tidak menggunakan alat AI dalam penyusunan laporan.
+E. Luaran Project
+Setiap mahasiswa wajib mengumpulkan:
+1. Laporan project dalam format PDF.
+2. Kode program R.
+3. Dataset yang digunakan.
+4. File pendukung lain jika ada, misalnya gambar hasil visualisasi, dokumentasi
+tambahan, atau file hasil prapemrosesan data.
+Seluruh file dikumpulkan dalam bentuk ZIP
+F. Ketentuan Teknis Penulisan
+1. Laporan ditulis menggunakan bahasa Indonesia yang baik dan benar.
+2. Format kertas A4.
+3. Font Times New Roman ukuran 12.
+4. Spasi 1,5.
+5. Margin normal: kiri 4 cm, kanan 3 cm, atas 3 cm, bawah 3 cm.
+6. Setiap tabel dan gambar harus memiliki nomor dan judul.
+7. Setiap tabel dan gambar harus dijelaskan dalam teks.
+8. Sitasi dalam teks harus sesuai dengan daftar pustaka.
+9. Tidak diperbolehkan menggunakan referensi palsu.
+10. Tidak diperbolehkan hanya menyalin output program tanpa interpretasi.
+G. Catatan Penting
+1. Dataset yang digunakan boleh sama antar mahasiswa, tetapi metode, pertanyaan
+penelitian, atau pendekatan analisis harus berbeda.
+2. Dilarang menggunakan referensi palsu. Pelanggaran terhadap ketentuan ini akan
+dikenakan nilai 0 untuk project akhir.
+3. Mahasiswa wajib memastikan bahwa seluruh hasil analisis dapat dijelaskan dan
+dipertanggungjawabkan.
+4. Project dikumpulkan di class.ipb.ac.id paling lambat pada hari Minggu, 14 Juni 2026
+pukul 23.59 WIB.
+H. Kriteria Penilaian
+Komponen Penilaian Bobot
+Kesesuaian topik, dataset, dan pertanyaan penelitian 10%
+Kualitas pendahuluan dan rumusan masalah 10%
+Penjelasan data dan prapemrosesan 10%
+Ketepatan pemilihan metode 15%
+Penerapan metode dan kode program 15%
+Hasil, pembahasan, dan interpretasi 20%
+Kesimpulan dan saran 5%
+Kualitas referensi dan sitasi 5%
+Kerapian laporan dan kelengkapan luaran 5%
+Kepatuhan terhadap ketentuan penggunaan AI 5%
+Total 100%

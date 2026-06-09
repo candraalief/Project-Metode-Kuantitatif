@@ -1,0 +1,67 @@
+PENDAHULUAN	1
+1.1 Latar Belakang	1
+1.2 Urgensi Penelitian	1
+1.3 Rumusan Masalah	1
+1.4 Tujuan Penelitian	1
+1.5 Manfaat Penelitian	1
+1.6 Ruang Lingkup Penelitian	1
+DATA	2
+2.1 Nama Dataset	2
+2.2 Sumber Dataset	2
+2.3 Deskripsi Umum Dataset	2
+2.4 Jumlah Observasi dan Variabel	2
+2.5 Deskripsi Variabel	2
+2.6 Variabel yang Digunakan dalam Model	2
+2.7 Kondisi Missing Value	2
+2.8 Proses Pembersihan Data	2
+2.9 Alasan Pemilihan Dataset	2
+METODE	3
+3.1 Metode yang Digunakan	3
+3.2 Alasan Pemilihan Metode K-Nearest Neighbor	3
+3.3 Kesesuaian Metode dengan Jenis Data	3
+3.4 Konsep Dasar K-Nearest Neighbor	3
+3.5 Rumus Jarak Euclidean	3
+3.6 Prapemrosesan Data	3
+3.6.1 Seleksi Variabel	3
+3.6.2 Penanganan Missing Value	3
+3.6.3 Encoding Variabel Kategorik	3
+3.6.4 Normalisasi Variabel Numerik	3
+3.7 Pembagian Data Latih dan Data Uji	4
+3.8 Penentuan Variasi Nilai k	4
+3.9 Evaluasi Model	4
+3.9.1 Confusion Matrix	4
+3.9.2 Accuracy	4
+3.9.3 Precision	4
+3.9.4 Recall	4
+3.9.5 F1-score	4
+3.10 Alur Analisis	4
+HASIL DAN PEMBAHASAN	5
+4.1 Eksplorasi Data	5
+4.1.1 Ringkasan Dataset	5
+4.1.2 Distribusi Survival Penumpang	5
+4.1.3 Survival Berdasarkan Jenis Kelamin	5
+4.1.4 Survival Berdasarkan Kelas Penumpang	5
+4.1.5 Survival Berdasarkan Jumlah Keluarga	5
+4.1.6 Survival Berdasarkan Pelabuhan Keberangkatan	5
+4.1.7 Distribusi Usia dan Tarif Penumpang	5
+4.2 Hasil Prapemrosesan Data	5
+4.2.1 Penanganan Missing Value	5
+4.2.2 Seleksi Variabel	5
+4.2.3 Encoding Variabel Kategorik	6
+4.2.4 Normalisasi Variabel Numerik	6
+4.2.5 Pembagian Data Latih dan Data Uji	6
+4.3 Hasil Pengujian KNN Berdasarkan Variasi Nilai k	6
+4.4 Confusion Matriks Model Terbaik	6
+4.5 Interpretasi Accuracy, Precision, Recall, dan F1-score	6
+4.6 Hasil Prediksi dan Submission Kaggle	6
+4.7 Pembahasan Berdasarkan Rumusan Masalah	6
+4.8 Kelebihan dan Keterbatasan Metode KNN	6
+4.9 Keterkaitan Hasil dengan Teori	6
+KESIMPULAN DAN SARAN	7
+5.1 Kesimpulan	7
+5.2 Saran	7
+PERNYATAAN PENGGUNAAN AI	8
+DAFTAR PUSTAKA	9
+LAMPIRAN	10
+Lampiran 1. Kode Program R untuk Penerapan KNN	10
+Lampiran 2. Screenshot Skor Kaggle	10
